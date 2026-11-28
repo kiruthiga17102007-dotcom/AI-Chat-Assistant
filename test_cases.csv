@@ -1,0 +1,7 @@
+Test Case,Input,Expected Result,Status
+TC01,What is Python?,AI-generated explanation,Passed
+TC02,Explain Generative AI,Relevant AI-generated response,Passed
+TC03,My name is Kiruthiga,Save exact name,Passed
+TC04,What is my name?,Recall Kiruthiga,Passed
+TC05,Empty input,Show validation message,Needs verification
+TC06,What are the advantages of Python?,Relevant AI-generated response,Passed
